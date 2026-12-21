@@ -1,1 +1,181 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Express - Online Food Ordering</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <a href="#" class="brand">🍴 Food Express</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart
+            <span id="cart-count">0</span>
+        </button>
+
+    </header>
+
+    <!-- Home Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    FRESH • TASTY • DELIVERED
+                </p>
+
+                <h1>
+                    Your favorite food,
+                    <br>
+                    <span>just a click away.</span>
+                </h1>
+
+                <p>
+                    Discover delicious meals and enjoy
+                    a simple online ordering experience.
+                </p>
+
+                <a href="#menu" class="primary-button">
+                    Explore Menu
+                </a>
+
+            </div>
+
+            <div class="hero-art">
+                🍔 🍟 🥤
+            </div>
+
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section" id="menu">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">OUR MENU</p>
+                    <h2>Popular Dishes</h2>
+                </div>
+
+                <p>Freshly prepared favorites</p>
+
+            </div>
+
+            <div class="food-grid" id="food-grid">
+                <!-- Food items are displayed using JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+
+            <div>
+                <p class="eyebrow">WHY FOOD EXPRESS?</p>
+
+                <h2>
+                    Good food makes every day better.
+                </h2>
+            </div>
+
+            <p>
+                Browse a simple menu, add dishes to your
+                cart, and review your order total.
+                Enjoy a convenient food ordering experience.
+            </p>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>Questions about your order?</h2>
+
+            <p>Email: hello@foodexpress.example</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Food Express. Student Project Demo.
+    </footer>
+
+    <!-- Shopping Cart Popup -->
+    <div
+        class="modal-backdrop"
+        id="cart-modal"
+        onclick="closeCart(event)"
+    >
+
+        <div
+            class="modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="cart-title"
+        >
+
+            <button
+                class="close"
+                onclick="hideCart()"
+                aria-label="Close"
+            >
+                ×
+            </button>
+
+            <h2 id="cart-title">Your Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-total">
+
+                <strong>Total</strong>
+
+                <strong id="cart-total">₹0</strong>
+
+            </div>
+
+            <button
+                class="primary-button checkout"
+                onclick="checkout()"
+            >
+                Place Demo Order
+            </button>
+
+            <p class="small-note">
+                Demo only — no real payment or order is processed.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
